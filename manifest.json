@@ -1,0 +1,22 @@
+{
+  "name": "RESEAU 5.0 ",
+  "short_name": " RESEAU 5.0",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "712x712",
+      "type": "image/png"
+    }
+  ]
+}
